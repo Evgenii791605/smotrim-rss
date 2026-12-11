@@ -24,6 +24,9 @@ OWNER_NAME = "Sergey"
 OWNER_EMAIL = "me@coyotle.ru"
 FUNDING_URL = "https://pay.cloudtips.ru/p/a368e9f8"
 
+# Адрес, по которому публикуются ленты (GitHub Pages этого форка)
+BASE_URL = "https://evgenii791605.github.io/smotrim-rss/"
+
 TIMEZONE = "Europe/Moscow"
 
 ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
@@ -613,7 +616,7 @@ def write_opml(stations_data: StationsDataModel):
     for station in stations_data.stations:
         lines.append(f'\t\t<outline text="{station.name}">')
         for podcast in station.podcasts:
-            xml_url = "https://rss.coyotle.ru/" + podcast.feed.replace("docs/", "")
+            xml_url = BASE_URL + podcast.feed.replace("docs/", "")
             lines.append(
                 f'\t\t\t<outline text="{podcast.title}" type="rss" '
                 f'xmlUrl="{xml_url}" htmlUrl="{podcast.website}"/>'

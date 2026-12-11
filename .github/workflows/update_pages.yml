@@ -24,9 +24,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: self-hosted
-    env:
-      ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION: true
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -41,8 +39,7 @@ jobs:
 
       - name: Install python dependencies
         run: |
-          sudo apt update
-          sudo apt install -y python3-pip
+          python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Install and configure locale
