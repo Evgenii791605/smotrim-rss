@@ -2,54 +2,21 @@
 <opml version="2.0">
 	<head>
 		<title>Подкасты платформы Смотрим</title>
-		<dateCreated>11 дек. 26 13:13:10 +0000</dateCreated>
+		<dateCreated>11 дек. 26 13:27:26 +0000</dateCreated>
 	</head>
 	<body>
 		<outline text="Вести ФМ">
-			<outline text="Железная логика" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/61016.xml" htmlUrl="https://smotrim.ru/brand/61016"/>
 			<outline text="Формула смысла" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/61007.xml" htmlUrl="https://smotrim.ru/brand/61007"/>
 			<outline text="Американские горки" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/63263.xml" htmlUrl="https://smotrim.ru/brand/63263"/>
 			<outline text="Еврозона" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/62139.xml" htmlUrl="https://smotrim.ru/brand/62139"/>
-			<outline text="Бывшие" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/62046.xml" htmlUrl="https://smotrim.ru/brand/62046"/>
-			<outline text="Параллели" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/61175.xml" htmlUrl="https://smotrim.ru/brand/61175"/>
 			<outline text="Восточная шкатулка" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/62186.xml" htmlUrl="https://smotrim.ru/brand/62186"/>
-			<outline text="Нацвопрос" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/61015.xml" htmlUrl="https://smotrim.ru/brand/61015"/>
 			<outline text="Иллюзия власти" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/67761.xml" htmlUrl="https://smotrim.ru/brand/67761"/>
-			<outline text="Штатный корреспондент" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/66024.xml" htmlUrl="https://smotrim.ru/brand/66024"/>
-			<outline text="Угол зрения" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/69014.xml" htmlUrl="https://smotrim.ru/brand/69014"/>
-			<outline text="Традиции" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/64392.xml" htmlUrl="https://smotrim.ru/brand/64392"/>
-			<outline text="Альтера Парс" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/60977.xml" htmlUrl="https://smotrim.ru/brand/60977"/>
-			<outline text="Большой формат" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/62330.xml" htmlUrl="https://smotrim.ru/brand/62330"/>
-			<outline text="Внешний контур" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/70198.xml" htmlUrl="https://smotrim.ru/brand/70198"/>
 			<outline text="Энергономика" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/68185.xml" htmlUrl="https://smotrim.ru/brand/68185"/>
-			<outline text="Дневной рубеж" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/65871.xml" htmlUrl="https://smotrim.ru/brand/65871"/>
-			<outline text="Информбистро" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/61029.xml" htmlUrl="https://smotrim.ru/brand/61029"/>
-			<outline text="Хай-Тек" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/60950.xml" htmlUrl="https://smotrim.ru/brand/60950"/>
 			<outline text="Рулевой" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/68922.xml" htmlUrl="https://smotrim.ru/brand/68922"/>
-			<outline text="Научный факт" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/69679.xml" htmlUrl="https://smotrim.ru/brand/69679"/>
 			<outline text="Политика на шпильках" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/75867.xml" htmlUrl="https://smotrim.ru/brand/75867"/>
-			<outline text="Цифровой след" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/vesti/72094.xml" htmlUrl="https://smotrim.ru/brand/72094"/>
-		</outline>
-		<outline text="Маяк">
-			<outline text="Физики и лирики" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/62250.xml" htmlUrl="https://smotrim.ru/brand/62250"/>
-			<outline text="Белая студия" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/60200.xml" htmlUrl="https://smotrim.ru/brand/60200"/>
-			<outline text="Сергей Стиллавин и его друзья" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/58219.xml" htmlUrl="https://smotrim.ru/brand/58219"/>
-			<outline text="Трудности перехода" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/69881.xml" htmlUrl="https://smotrim.ru/brand/69881"/>
-			<outline text="Хорошо темперированный эфир" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/67656.xml" htmlUrl="https://smotrim.ru/brand/67656"/>
-			<outline text="Пойми себя, если сможешь" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/64495.xml" htmlUrl="https://smotrim.ru/brand/64495"/>
-			<outline text="МузДок" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/65317.xml" htmlUrl="https://smotrim.ru/brand/65317"/>
-			<outline text="Мужчина. Руководство по эксплуатации" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/73273.xml" htmlUrl="https://smotrim.ru/brand/73273"/>
-			<outline text="Не просто Мария" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/73178.xml" htmlUrl="https://smotrim.ru/brand/73178"/>
-			<outline text="Обратная сторона музыки" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/mayak/73358.xml" htmlUrl="https://smotrim.ru/brand/73358"/>
-		</outline>
-		<outline text="Радио России">
-			<outline text="Российский радиоуниверситет" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/radiorus/63253.xml" htmlUrl="https://smotrim.ru/brand/63253"/>
-			<outline text="КультБригада: слово, смысл, литература" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/radiorus/65486.xml" htmlUrl="https://smotrim.ru/brand/65486"/>
 		</outline>
 		<outline text="Соловьёв LIVE">
 			<outline text="Соловьёв LIVE" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/soloviev/66924.xml" htmlUrl="https://smotrim.ru/brand/66924"/>
-			<outline text="Полный контакт" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/soloviev/60948.xml" htmlUrl="https://smotrim.ru/brand/60948"/>
-			<outline text="Гаспарян" type="rss" xmlUrl="https://evgenii791605.github.io/smotrim-rss/podcast/soloviev/68730.xml" htmlUrl="https://smotrim.ru/brand/68730"/>
 		</outline>
 	</body>
 </opml>
